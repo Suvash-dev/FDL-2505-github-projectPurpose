@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --primaryColor:#fc0;
+  --secondaryColor:#353535;
+  --bgGradient: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+ 
+}
+img{
+    max-width: 100%;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul,ol{
+    list-style: none;
+}
+
+h1,h2,h3,h4,h5,h6,p,ul,ol,span {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: var(--font-family);
+    background-color: black;
+}
+
+
+header a{
+    color: white;
+    font-size: 30px;
+   
+}
+
+header a img{
+    width: 80px;
+    height: 80px;
+    
+}
+
+#halal{
+    
+    left: 30px;
+}
